@@ -1,6 +1,6 @@
 {
-  "version": "1.0.47",
-  "releaseDate": "2026-12-08T18:21:24.020Z",
+  "version": "1.0.48",
+  "releaseDate": "2026-12-09T19:37:03.780Z",
   "changelog": [
     "Spectral vocal isolation with FFT denoising, formant EQ & speech gating",
     "Cross-platform Linux binary discovery and Linux-native engine updater parity",
@@ -10,30 +10,30 @@
   ],
   "platforms": {
     "windows": {
-      "fileName": "Velotoma-Media-Engine-Setup-v1.0.47.exe",
-      "url": "Velotoma-Media-Engine-Setup-v1.0.47.exe",
-      "sha256": "5a25e517c2143645ab814928ed8b4819024b5926f51d5ec09df17d1350ed63f1",
-      "size": 50715875
+      "fileName": "Velotoma-Media-Engine-Setup-v1.0.48.exe",
+      "url": "Velotoma-Media-Engine-Setup-v1.0.48.exe",
+      "sha256": "1947e5c49878086a0cf535e5b5f8183b6087905793f7dcfb2ea4b86ca460df1d",
+      "size": 50715745
     },
     "windows_dev": {
-      "fileName": "Velotoma-Media-Engine-Dev-Setup-v1.0.47.exe",
-      "url": "Velotoma-Media-Engine-Dev-Setup-v1.0.47.exe",
-      "sha256": "f3cd3d15c9f7081d682b27230dbd331763b8d05e4166410b8bcd74c924983abd",
-      "size": 50716089
+      "fileName": "Velotoma-Media-Engine-Dev-Setup-v1.0.48.exe",
+      "url": "Velotoma-Media-Engine-Dev-Setup-v1.0.48.exe",
+      "sha256": "84425f088decba06fc0629ae00e517592c33e31b7f75d3f62b657dcd797fc221",
+      "size": 50715979
     },
     "linux": {
-      "fileName": "Velotoma-Media-Engine-Setup-v1.0.47-linux-x64.sh",
-      "url": "Velotoma-Media-Engine-Setup-v1.0.47-linux-x64.sh",
-      "sha256": "14c0f47e55f31708a0ff40e53842c8e7a66942f2581777092974feefd721e2ad",
-      "size": 52712838
+      "fileName": "Velotoma-Media-Engine-Setup-v1.0.48-linux-x64.sh",
+      "url": "Velotoma-Media-Engine-Setup-v1.0.48-linux-x64.sh",
+      "sha256": "3ba665458d6dfdf004ab62329f3741e6bfcc3e10cf23cdf43aaf2f78b18f0bcf",
+      "size": 52712733
     }
   },
   "extension": {
     "id": "odcahhkipbkgkcljfnolkaiibomhpfij",
-    "version": "1.0.47",
-    "fileName": "Velotoma-Web-Assistant-v1.0.47.crx",
-    "url": "Velotoma-Web-Assistant-v1.0.47.crx",
-    "sha256": "2c96248c4429522dcb39776f3dfa11b066c2fc04ce75695b3430be32a16d98af",
-    "size": 746309
+    "version": "1.0.48",
+    "fileName": "Velotoma-Web-Assistant-v1.0.48.crx",
+    "url": "Velotoma-Web-Assistant-v1.0.48.crx",
+    "sha256": "34442ca0dc16e5865c0070495c12eb2666f9be9e0435daebfdc74c82f78ae644",
+    "size": 746251
   }
 }
