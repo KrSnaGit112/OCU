@@ -35,7 +35,7 @@ foreach ($u in $manifestUrls) {
     try {
         $manifest = Invoke-RestMethod -Uri $u -UseBasicParsing -TimeoutSec 20
         if ($manifest -and $manifest.version) { break }
-    } catch { }
+    } catch { Write-Verbose $_.Exception.Message }
 }
 if (-not $manifest -or -not $manifest.version) {
     throw "Could not fetch release.json from GitHub OCU."
