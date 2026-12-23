@@ -1,6 +1,6 @@
 {
   "version": "1.0.55",
-  "releaseDate": "2026-12-23T12:23:46.695Z",
+  "releaseDate": "2026-12-23T13:04:48.326Z",
   "changelog": [
     "Spectral vocal isolation with FFT denoising, formant EQ & speech gating",
     "Cross-platform Linux binary discovery and Linux-native engine updater parity",
@@ -12,20 +12,20 @@
     "windows": {
       "fileName": "Velotoma-Media-Engine-Setup-v1.0.55.exe",
       "url": "Velotoma-Media-Engine-Setup-v1.0.55.exe",
-      "sha256": "8351327d715a97ce7b6fe71df1a3e8146c7e764943db854a6f8d8a27e16f8bd2",
-      "size": 50727870
+      "sha256": "4021f0f94253172486a828b7f6c38d6bac2bdc01db7c80b0378227250466ea0b",
+      "size": 50792169
     },
     "windows_dev": {
       "fileName": "Velotoma-Media-Engine-Dev-Setup-v1.0.55.exe",
       "url": "Velotoma-Media-Engine-Dev-Setup-v1.0.55.exe",
-      "sha256": "195bebfc6ac2de3b3b5c6212d0a07135b6e321f50516dbe0fcd7c0c989a78cfc",
-      "size": 50728082
+      "sha256": "36d5bd304084ae5543e10c5eac57ce1baa8f0c03389d70ae8bc497dc98110c21",
+      "size": 50792377
     },
     "linux": {
       "fileName": "Velotoma-Media-Engine-Setup-v1.0.55-linux-x64.sh",
       "url": "Velotoma-Media-Engine-Setup-v1.0.55-linux-x64.sh",
-      "sha256": "8e4737943f7168bb4445b463265d16081b72bfdc550791fc4158b8b9f767e073",
-      "size": 52726878
+      "sha256": "3f5d97dad376a06d2338c45aedc86218003fc35572f5cdfde0576c4c52757708",
+      "size": 52802102
     }
   },
   "extension": {
@@ -33,7 +33,7 @@
     "version": "1.0.55",
     "fileName": "Velotoma-Web-Assistant-v1.0.55.crx",
     "url": "Velotoma-Web-Assistant-v1.0.55.crx",
-    "sha256": "db06625891a94a6b118a2adb939a8e8fb60f2772f60c2da25569a9ca5b8401ab",
-    "size": 746255
+    "sha256": "f08028cb78d4838ed13eec0d872264afa08f20dd64a3b744c4a2a0ec6aed5c3f",
+    "size": 746321
   }
 }
